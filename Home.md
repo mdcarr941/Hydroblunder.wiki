@@ -1,6 +1,6 @@
 Welcome to the Hydroblunder wiki!
 
-Hydroblunder is a small water plant - fits on a table - to help cybersecurity folks understand and defend industrial control systems (ICS). 
+Hydroblunder is a small water treatment plant - fits on a table - to help cybersecurity folks understand and defend industrial control systems (ICS). 
 
 (photo)
 
