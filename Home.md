@@ -17,7 +17,7 @@ OFF LIMITS / NOT PART OF THE CTF
 * legion.ics
 
 
-A real life scenario is the compromise internet-connected Programmable Logic Controllers (PLCs) in a water treatment plant near Pittsburgh, PA Since a local brewery used the same PLCs, they were also affected https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-335a
+A real life scenario is the compromise internet-connected Programmable Logic Controllers (PLCs) in a water treatment plant near Pittsburgh, PA in late 2023. Since a local brewery used the same PLCs, they were also affected https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-335a
 
 Note that this is for educational purposes only. Always always always get permission to conduct any real-life cybersecurity research or hacking. 
 
