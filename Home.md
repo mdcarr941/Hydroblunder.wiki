@@ -1,16 +1,16 @@
 Welcome to the Hydroblunder wiki!
 
-Hydroblunder is a small water treatment plant - fits on a table - to help cybersecurity folks understand and defend industrial control systems (ICS). 
+Hydroblunder is a small water treatment plant - it fits on a table - to help cybersecurity folks understand and defend industrial control systems (ICS). 
 
-(photo)
+![waterplant2](https://github.com/user-attachments/assets/8eaf40c4-1062-4c29-9a14-6f60428f9507)
 
 The plant was created and built by mdcarr941 as part of the 502 Project https://502project.org/ and is part of a Capture the Flag (CTF) tournament in ICS Village https://icsvillage.com/ at DefCon 33. https://defcon.org/ 
 
 CTF Notes
-Connect to the wifi
-Go to 
-Connect to 'esp.ics'
-Explore the network!
+Connect to the wifi Hydroblunder / password definitelysafe
+Load esp.ics into your browser
+Follow those instructions!
+
 Check back to the log-in webpage when you have hacked the system - the web page will show the flag.
 
 OUT OF SCOPE / NOT PART OF THE CTF
